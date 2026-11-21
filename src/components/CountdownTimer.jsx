@@ -208,7 +208,7 @@ const CountdownTimer = () => {
             {/* botón inscríbete + sublabel */}
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "6px" }}>
               <a
-                href="https://tepuy.b9ticketing.com"
+                href="https://tepuy.b9ticketing.com/resultados/69f3c4510aa6cda13585d8a1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ct-btn-inscribe"
@@ -224,7 +224,7 @@ const CountdownTimer = () => {
                   whiteSpace: "nowrap",
                 }}
               >
-                INSCRÍBETE AHORA →
+                VER RESULTADOS →
               </a>
               <span style={{
                 fontSize: "10px", fontWeight: 700, color: "#a2432d",
