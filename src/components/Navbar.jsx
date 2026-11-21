@@ -207,12 +207,12 @@ const Navbar = ({ scrollY }) => {
 
                 {/* Botón inscríbete desktop */}
                 <a
-                  href="https://tepuy.b9ticketing.com"
+                  href="https://tepuy.b9ticketing.com/resultados/69f3c4510aa6cda13585d8a1"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="nav-register"
                 >
-                  INSCRÍBETE
+                  VER RESULTADOS
                 </a>
               </div>
             )}
@@ -280,13 +280,13 @@ const Navbar = ({ scrollY }) => {
 
             {/* Botón inscríbete mobile */}
             <a
-              href="https://tepuy.b9ticketing.com"
+              href="https://tepuy.b9ticketing.com/resultados/69f3c4510aa6cda13585d8a1"
               target="_blank"
               rel="noopener noreferrer"
               className="nav-mobile-register"
               onClick={() => setOpen(false)}
             >
-              INSCRÍBETE AHORA
+              VER RESULTADOS
             </a>
           </div>
         )}
