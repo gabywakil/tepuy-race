@@ -280,7 +280,7 @@ const RegistrationCTA = () => {
 
               <button
                 type="button"
-                onClick={() => window.open('https://tepuy.b9ticketing.com', '_blank')}
+                onClick={() => window.open('https://tepuy.b9ticketing.com/resultados/69f3c4510aa6cda13585d8a1', '_blank')}
                 className="cta-main-btn"
                 style={{
                   width:'100%', backgroundColor:'#c85a3e', color:'#f5f1e8',
@@ -293,7 +293,7 @@ const RegistrationCTA = () => {
                   marginBottom:'12px',
                 }}
               >
-                INSCRÍBETE AHORA <ArrowRight size={22} strokeWidth={3}/>
+                VER RESULTADOS <ArrowRight size={22} strokeWidth={3}/>
               </button>
 
               <div style={{
