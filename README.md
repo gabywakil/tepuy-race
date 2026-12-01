@@ -1,16 +1,53 @@
-# React + Vite
+# Tepuy Race
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="docs/preview.jpg" alt="Vista previa de Tepuy Race" width="900">
+</p>
 
-Currently, two official plugins are available:
+Sitio oficial de Tepuy Race, carrera de trail running en Venezuela.  
+*Official website of Tepuy Race, a trail running race in Venezuela · tepuyrace.com.*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[Ver en vivo / Live demo →](https://www.tepuyrace.com/)**
 
-## React Compiler
+## Español
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Sitio oficial de Tepuy Race, la carrera de trail running que te permite conocer Venezuela: información de la carrera, premios, patrocinantes, inscripciones y resultados.
 
-## Expanding the ESLint configuration
+### Qué incluye
+- Hero con video
+- Información, premios y patrocinantes
+- Inscripción y resultados
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Tecnologías
+`React` · `Vite` · `CSS`
+
+### Cómo verlo
+```bash
+npm install
+npm run dev     # http://localhost:5173
+npm run build   # genera dist/
+```
+
+## English
+
+Official website of Tepuy Race, the trail running race that lets you discover Venezuela: race info, prizes, sponsors, registration and results.
+
+### Features
+- Video hero
+- Race info, prizes and sponsors
+- Registration and results
+
+### Tech stack
+`React` · `Vite` · `CSS`
+
+### Run it
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+---
+
+Diseño y desarrollo: **Gabriella Wakil** · [GW Studios](https://www.instagram.com/gw.studios_/)  
+Design & development: **Gabriella Wakil** · [GW Studios](https://www.instagram.com/gw.studios_/)
